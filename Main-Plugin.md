@@ -13,7 +13,7 @@ Basically, strings can contain templates. Templates are pieces of code that are 
 we can do  
 `val s = "hi, $name! How are you?`  
 We can also put expressions into the strings, not just variables. We do that with `${exp}`. A good example would be like  
-`val s = "There are ${Bukkit.getMaxPlayers() - Bukkit.getOnlinePlayers().size}`  
+`val s = "There are ${Bukkit.getMaxPlayers() - Bukkit.getOnlinePlayers().size} players online`  
 Using this is extremely useful and looks much cleaner that doing a normal concatenation with the `+` operator in Java.
 
 ## Registering CommandExecutors and Listeners
